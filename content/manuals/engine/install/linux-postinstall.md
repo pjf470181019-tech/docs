@@ -64,7 +64,7 @@ To create the `docker` group and add your user:
    > If you're running Linux in a virtual machine, it may be necessary to
    > restart the virtual machine for changes to take effect.
 
-   You can also run the following command to activate the changes to groups:
+   Alternatively, run the following command to start a new shell with `docker` as its primary group. Existing sessions aren't updated, and some applications may not work as expected in this shell. Exit the shell to return to your previous session:
 
    ```console
    $ newgrp docker
